@@ -2,4 +2,4 @@
 type: experiment
 enabled: false
 flag: fakeBool2
-value: true
+value: false
